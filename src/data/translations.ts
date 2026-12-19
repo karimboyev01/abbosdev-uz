@@ -91,6 +91,39 @@ export const PROJECTS: ProjectItem[] = [
     },
   },
   {
+    id: "boxram-hot-dog",
+    title: "Boxram Hot-Dog",
+    category: "web",
+    tags: ["HTML5", "CSS3", "JavaScript", "UZ / RU", "Yandex Maps"],
+    liveUrl: "https://boxram-hot-dog.vercel.app/",
+    githubUrl: "https://github.com/karimboyev01/boxram-hot-dog",
+    accent: "from-amber-500/35 via-red-500/20 to-transparent",
+    uz: {
+      subtitle: "Urganchdagi fast-food maskani uchun ikki tilli landing page",
+      description:
+        "Boxram Hot-Dog uchun yaratilgan zamonaviy landing page: O'zbekcha/Ruscha til almashtirgich, menyu, foto galereya, WhatsApp/Telegram buyurtma formasi va Yandex Maps integratsiyasi.",
+      details:
+        "Urganch shahri, Kamolot mahallasidagi tez ovqatlanish maskani uchun maxsus ishlab chiqilgan. Mobil qurilmalarga to'liq mos, SEO optimallashtirilgan va Yandex Maps kartochkasiga ulashga tayyor veb-sayt.",
+      role: "Frontend & Vibe Coder",
+    },
+    ru: {
+      subtitle: "Двуязычный лендинг для кафе быстрого питания в Ургенче",
+      description:
+        "Современный лендинг для Boxram Hot-Dog: переключатель языков UZ/RU, меню, фотогалерея, форма заказа в WhatsApp/Telegram и интеграция Яндекс Карт.",
+      details:
+        "Разработан для заведения в Ургенче (махалля Камолот). Полная мобильная адаптация, SEO-разметка и готовая интеграция для карточки в Яндекс Картах.",
+      role: "Frontend & Vibe Coder",
+    },
+    en: {
+      subtitle: "Bilingual landing page for a fast-food spot in Urgench",
+      description:
+        "Modern landing page for Boxram Hot-Dog featuring an UZ/RU language switcher, menu showcase, photo gallery, WhatsApp/Telegram order form, and Yandex Maps integration.",
+      details:
+        "Built for a fast-food spot in Urgench (Kamolot neighborhood). Fully responsive, SEO-ready, and optimized for direct linking from Yandex Maps.",
+      role: "Frontend & Vibe Coder",
+    },
+  },
+  {
     id: "aiogram-shop-bot",
     title: "ShopBot Pro (aiogram)",
     category: "telegram",
